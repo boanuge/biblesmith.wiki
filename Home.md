@@ -1,11 +1,11 @@
 <!-- Information -->
-<!-- Last Updated Date: 20150828 -->
+<!-- Last Updated Date: 20170531 -->
 
 ※ The Bible-smith Project: "The Gospel for Everyone"
 
-This project develops any kind of Bible related Apps/Info. for more effective and efficient evangelism.
+This project supports any kind of computer related Bible works for more effective and efficient Evangelism.
 
-ps. Please walk together with this project by prayer, and you can send us the Bible text (VPL: Verse Per Line Format) in any language where needs the gospel. We will develop a Bible android app. of that language. Every processes and products are free of charge.
+ps. Please walk together with this project by prayer, and you can send us the Bible text (VPL: Verse Per Line Format) in any language where needs the Gospel. We will develop a Bible android application of that language. Every processes and products are free of charge.
 
 <br>+ We are conscious that all things are working together for good to those who have love for God in His purpose. [Romans 8:28]
 <br>+ My life is to complete the task the Lord has given me to testify to the Gospel of the grace of God, so that I may finish my race with joy. [Acts 20:24]
@@ -19,7 +19,7 @@ http://krns.org
 | name              = The Bible-smith Project 
 | mission_statement = The Gospel for Everyone 
 | owner             = The Holy Spirit 
-| founder           = Dr. Seung-Hwa Chung 
+| operator          = Dr. Seung-Hwa Chung 
 | established       = {{Start date|mf=yes|1997|06|21}} 
 | current status    = Active 
 | url_home          = {{URL|http://krns.org}} 
@@ -30,7 +30,7 @@ http://krns.org
 
 '''The Bible-smith Project''' is the project that works on any kind of [[Bible]] related applications and information for more effective and efficient [[Evangelism]] with the vision "The [[Gospel]] for Everyone".
 
-From the project, more than 10,000 Gospel related contents<ref>{{cite web|url=http://youtube.com/boanuge | title=YouTube Biblesmith shared contents}}</ref> and more than 200 android/iOS applications<ref>{{cite web|url=https://play.google.com/store/apps/developer?id=The+Bible-smith+Project | title=Google Play Biblesmith applications}}</ref><ref>{{cite web|url=https://itunes.apple.com/us/developer/seung-hwa-chung/id645392612 | title=Apple iOS Biblesmith applications}}</ref> - including Bibles in more than 70 different languages - have been developed and/or shared to the world since 1997.
+From the project, more than 10,000 Gospel related contents<ref>{{cite web|url=http://youtube.com/boanuge | title=YouTube Biblesmith shared contents}}</ref> and more than 200 android/iOS applications<ref>{{cite web|url=https://play.google.com/store/apps/developer?id=The+Bible-smith+Project | title=Google Play Biblesmith applications}}</ref> - including Bibles in more than 70 different languages - have been developed and/or shared to the world since 1997.
 
 == About Bible ==
 The Bible<br>
@@ -44,3 +44,25 @@ All texts/contents in the Scripture testify about Jesus Christ either directly o
 
 ==References==
 {{reflist}}
+
+== External links ==
+* {{cite web|title=The Bible-smith Project|url=http://krns.org}}
+* {{cite web|title=Donate:The Bible-smith Project|url=https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=CXZ7VHF5S4DV2&lc=IE&item_name=The%20Bible%2dsmith%20Project&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted}}
+* {{cite web|title=FB:The Bible-smith Project|url=http://www.facebook.com/Biblesmith.Project}}
+* {{cite web|title=Kids Bible Story Android Apps|url=http://play.google.com/store/search?q=cc.mannam+kbs&c=apps}}
+* {{cite web|title=Simple Bible Android Apps|url=http://play.google.com/store/search?q=cc.mannam+simplebible&c=apps}}
+* {{cite web|title=Biblesmith Android Apps|url=http://play.google.com/store/search?q=cc.mannam+biblesmith&c=apps}}
+* {{cite web|title=Biblesmith Wiki|url=https://en.wikipedia.org/wiki/User:Boanuge/The_Bible-smith_Project}}
+* {{cite web|title=Biblesmith YouTube|url=http://youtube.com/boanuge}}
+
+* {{cite web|title=[APK] Biblesmith-Tube|url=http://boanuge.github.io/biblesmith/Public/ftp/BiblesmithTube.apk}}
+* {{cite web|title=[APK] Christian Chat - Dublin|url=http://mannam.cc/ftp//ChristianChat.apk}}
+* {{cite web|title=[APK] Simple Bible - Gift|url=http://boanuge.github.io/biblesmith/Public/ftp/SimpleBibleGift_English.apk}}
+* {{cite web|title=[APK] Simple Bible - Gift (KR)|url=http://boanuge.github.io/biblesmith/Public/ftp/SimpleBibleGift_Korean.apk}}
+* {{cite web|title=[APK] Kids Bible Story 22|url=http://boanuge.github.io/biblesmith/Public/ftp/kbs22_English.apk}}
+* {{cite web|title=[APK] Kids Bible Story 22 (KR)|url=http://boanuge.github.io/biblesmith/Public/ftp/kbs22_Korean.apk}}
+* {{cite web|title=[APK] Kids Bible Story 144|url=http://boanuge.github.io/biblesmith/Public/ftp/kbs144_English.apk}}
+* {{cite web|title=[EXE] SimpleBible Windows (KR)|url=http://boanuge.github.io/biblesmith/Public/ftp/SimpleBible_Windows.exe}}
+
+==See also==
+* https://en.wikipedia.org/wiki/User:Boanuge/The_Bible-smith_Project
